@@ -1,0 +1,140 @@
+.wp-picker-container.wp-picker-active {
+  background: rgba(68, 68, 68, 0.2666666667);
+  padding: 10px;
+}
+.wp-picker-container.wp-picker-active span.wp-picker-input-wrap {
+  display: inline-flex !important;
+  flex-direction: row;
+}
+.wp-picker-container .wp-color-result.button {
+  margin-bottom: 0 !important;
+}
+
+.arqvww-settings-tabs {
+  max-width: 99%;
+  display: flex;
+}
+.arqvww-settings-tabs th[scope=row] {
+  display: none;
+}
+.arqvww-settings-tabs ul#tabs-nav {
+  list-style: none;
+  margin: 0;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  background-color: #2271b1;
+  width: 240px;
+  padding-top: 50px;
+}
+.arqvww-settings-tabs ul#tabs-nav li {
+  font-weight: bold;
+  margin-bottom: 0;
+  cursor: pointer;
+}
+.arqvww-settings-tabs ul#tabs-nav li a {
+  text-decoration: none;
+  color: #fff;
+  padding: 15px 40px;
+  display: block;
+}
+.arqvww-settings-tabs ul#tabs-nav li a:focus {
+  box-shadow: none;
+  outline: none;
+}
+.arqvww-settings-tabs ul#tabs-nav li:hover a, .arqvww-settings-tabs ul#tabs-nav li.active a {
+  background-color: #fff;
+  color: #000;
+}
+.arqvww-settings-tabs .tab-contents-wrapper {
+  width: calc(100% - 240px);
+  background: #fff;
+  padding: 0 30px;
+}
+.arqvww-settings-tabs .tab-contents-wrapper .tab-content {
+  height: 600px;
+  overflow: auto;
+  margin: 30px 0;
+}
+.arqvww-settings-tabs .tab-contents-wrapper .tab-content#tab_menu_welcome {
+  max-width: 60%;
+}
+.arqvww-settings-tabs .tab-contents-wrapper .tab-content .tab-section {
+  margin-top: 40px;
+}
+.arqvww-settings-tabs .tab-contents-wrapper .tab-content .section-title {
+  padding: 10px 0;
+  border-bottom: 1px solid #ededed;
+}
+.arqvww-settings-tabs .tab-contents-wrapper .tab-content .settings-item {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+}
+.arqvww-settings-tabs .tab-contents-wrapper .tab-content .settings-item label {
+  width: 200px;
+  display: inline-block;
+}
+.arqvww-settings-tabs .tab-contents-wrapper .tab-content .settings-item input {
+  margin-right: 10px;
+}
+.arqvww-settings-tabs .tab-contents-wrapper .tab-content .sub-section {
+  display: flex;
+  flex-direction: column;
+}
+.arqvww-settings-tabs .tab-contents-wrapper .tab-content .sub-section label {
+  width: 200px;
+  display: inline-block;
+}
+.arqvww-settings-tabs .tab-contents-wrapper .tab-content .sub-section .settings-items {
+  display: flex;
+}
+.arqvww-settings-tabs .tab-contents-wrapper .tab-content .sub-section .settings-items .settings-item {
+  flex-direction: column;
+  align-items: baseline;
+  width: 80px;
+  margin-bottom: 0;
+}
+.arqvww-settings-tabs .tab-contents-wrapper .tab-content .sub-section .settings-items .settings-item input {
+  width: 80px;
+  margin-right: 0;
+  border-radius: 0px;
+}
+.arqvww-settings-tabs .tab-contents-wrapper .tab-content .sub-section .settings-items .settings-item:first-child input {
+  border-top-left-radius: 3px;
+  border-bottom-left-radius: 3px;
+  border-right: none;
+}
+.arqvww-settings-tabs .tab-contents-wrapper .tab-content .sub-section .settings-items .settings-item:last-child input {
+  border-top-right-radius: 3px;
+  border-bottom-right-radius: 3px;
+  border-left-width: 0px;
+}
+.arqvww-settings-tabs .tab-contents-wrapper .tab-content .sub-section .settings-items .settings-item:nth-of-type(2) input {
+  border-left-width: 1px;
+}
+.arqvww-settings-tabs .tab-contents-wrapper .tab-content .arqvww-features-list-wrapper {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+.arqvww-settings-tabs .tab-contents-wrapper .tab-content .arqvww-features-list-wrapper .arqvww-features-list {
+  background: #f3f3f3;
+  padding: 10px 40px;
+  border-radius: 3px;
+  min-width: 220px;
+}
+.arqvww-settings-tabs .tab-contents-wrapper .tab-content .arqvww-features-list-wrapper .arqvww-features-list li {
+  font-size: 15px;
+}
+.arqvww-settings-tabs .tab-contents-wrapper .tab-content .arqvww-features-list-wrapper .arqvww-features-list li span {
+  margin-right: 3px;
+}
+.arqvww-settings-tabs .tab-contents-wrapper .tab-content .arqvww-features-list-wrapper .arqvww-features-list li span.dashicons.dashicons-no {
+  color: red;
+}
+
+li#toplevel_page_arqvww-global-settings img {
+  width: 100%;
+  height: 18px;
+}/*# sourceMappingURL=admin.css.map */
